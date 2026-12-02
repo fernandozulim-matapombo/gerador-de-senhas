@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>meu gerador de senhas</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonte Inter Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Símbolos aritméticos flutuando em 3D no fundo -->
+    <div class="math-background">
+        <span class="math-symbol sym-1">+</span>
+        <span class="math-symbol sym-2">−</span>
+        <span class="math-symbol sym-3">×</span>
+        <span class="math-symbol sym-4">÷</span>
+        <span class="math-symbol sym-5">=</span>
+        <span class="math-symbol sym-6">%</span>
+        <span class="math-symbol sym-7">√</span>
+        <span class="math-symbol sym-8">≠</span>
+        <span class="math-symbol sym-9">π</span>
+    </div>
+
+    <main class="container">
+        <header class="header">
+            <h1 class="title">meu gerador de senhas</h1>
+            <p class="subtitle">Gere senhas ultra-seguras para o seu dia a dia utilizando combinações matemáticas.</p>
+        </header>
+
+        <!-- Campo para exibir a senha -->
+        <div class="password-box-3d">
+            <input type="text" id="password-output" readonly value="P@ssw0rd123!#" class="password-input">
+            <button class="btn-copy" title="Copiar Senha">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            </button>
+        </div>
+
+        <!-- Indicador da força da senha -->
+        <div class="strength-meter">
+            <span class="meter-label">Força da Senha:</span>
+            <div class="meter-bar-container">
+                <div class="meter-bar-fill"></div>
+            </div>
+            <span class="meter-text">Forte</span>
+        </div>
+
+        <!-- Opções do Gerador -->
+        <div class="options-container">
+            <!-- Tamanho da senha -->
+            <div class="option-group">
+                <div class="range-header">
+                    <label for="password-length">Tamanho da senha:</label>
+                    <span id="length-value" class="length-display">12</span>
+                </div>
+                <input type="range" id="password-length" min="6" max="32" value="12" class="range-slider">
+            </div>
+
+            <!-- Checkboxes de inclusão -->
+            <div class="checkbox-grid">
+                <label class="custom-checkbox">
+                    <input type="checkbox" checked>
+                    <span class="checkmark"></span>
+                    Letras maiúsculas (A-Z)
+                </label>
+
+                <label class="custom-checkbox">
+                    <input type="checkbox" checked>
+                    <span class="checkmark"></span>
+                    Letras minúsculas (a-z)
+                </label>
+
+                <label class="custom-checkbox">
+                    <input type="checkbox" checked>
+                    <span class="checkmark"></span>
+                    Números (0-9)
+                </label>
+
+                <label class="custom-checkbox">
+                    <input type="checkbox" checked>
+                    <span class="checkmark"></span>
+                    Símbolos (!@#$%&*)
+                </label>
+            </div>
+        </div>
+
+        <!-- Botão Principal Gerar -->
+        <button class="btn-generate-3d">
+            <span>GERAR NOVA SENHA</span>
+        </button>
+    </main>
+
+</body>
+</html>
